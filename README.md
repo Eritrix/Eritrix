@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+![Colorful ASCII fox](fox.svg)
 <!--
 **Eritrix/Eritrix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
