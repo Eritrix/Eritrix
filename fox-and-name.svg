@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="626" height="190" viewBox="0 0 626 190">
-  <g transform="scale(0.487)">
+<svg xmlns="http://www.w3.org/2000/svg" width="626" height="282" viewBox="0 0 626 282">
+  <g transform="scale(0.72)">
     <text x="12" y="28" fill="#F5E0DC" font-family="Consolas, Cascadia Mono, DejaVu Sans Mono, monospace" font-size="18">⠀⠀⠀⠀⣀⡀</text>
     <text x="12" y="48" fill="#F5E0DC" font-family="Consolas, Cascadia Mono, DejaVu Sans Mono, monospace" font-size="18">⠀⠀⠀⠀⣿⠙⣦⠀⠀⠀⠀⠀⠀⣀⣤⡶⠛⠁</text>
     <text x="12" y="68" fill="#F2CDCD" font-family="Consolas, Cascadia Mono, DejaVu Sans Mono, monospace" font-size="18">⠀⠀⠀⠀⢻⠀⠈⠳⠀⠀⣀⣴⡾⠛⠁⣠⠂⢠⠇</text>
@@ -19,7 +19,7 @@
     <text x="12" y="348" fill="#74C7EC" font-family="Consolas, Cascadia Mono, DejaVu Sans Mono, monospace" font-size="18">⠀⠀⠀⠈⢿⡇⡰⠋⠈⠙⠂⠙⠢</text>
     <text x="12" y="368" fill="#74C7EC" font-family="Consolas, Cascadia Mono, DejaVu Sans Mono, monospace" font-size="18">⠀⠀⠀⠀⠈⢧</text>
   </g>
-  <g transform="translate(166 60) scale(0.59)" shape-rendering="geometricPrecision">
+  <g transform="translate(232 120) scale(0.42)" shape-rendering="geometricPrecision">
     <circle cx="15" cy="20" r="4" fill="#F5C2E7"/>
     <circle cx="55" cy="20" r="4" fill="#F5C2E7"/>
     <circle cx="15" cy="30" r="4" fill="#F5C2E7"/>
