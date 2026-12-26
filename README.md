@@ -1,10 +1,8 @@
-<table>
-  <tr width="100">
-    <td><img src="fox.svg?v=2" alt="Colorful ASCII fox" width="890"></td>
-    <td>
-      <h2>Hi, I'm Erika!</h2>
-      <p>Welcome to my GitHub profile.</p>
-      <p>I'm interested in [your interests here].</p>
-    </td>
-  </tr>
-</table>
+<img align="left" src="fox-cropped.svg?v=4" alt="Colorful fox" width="600">
+
+### Hi, I'm Erika!
+
+Welcome to my GitHub profile.  
+I'm interested in [your interests here].
+
+<br clear="left">
